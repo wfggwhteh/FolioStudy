@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "3.0.0",
-  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.0/FolioStudy-Mobile-v3.0.0.apk",
-  "notes": "1. 單字跑酷改為雙擊螢幕衝刺，移除「加速衝刺」按鈕\n2. 支援手指不離屏連續上下滑動換道\n3. Android 新增真正全螢幕沉浸模式（自動隱藏狀態欄與導覽列，離開自動回直屏）\n4. 結算畫面升級為錯誤單字完整詞條清單（含詞性、音標、釋義、例句與發音）"
+  "versionCode": 70,
+  "versionName": "3.0.1",
+  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.1/FolioStudy-Mobile-v3.0.1.apk",
+  "notes": "1. 手機版統一設計系統（頂欄 44px、四級字級、三級圓角、統一留白 14px）\n2. 手機版彈窗全面統一為貼底 Bottom Sheet（含拖曳把手與 safe-area 保護）\n3. 首頁、背單字、記憶卡、精讀筆記首屏減量，打開即見核心動作與內容\n4. 次要操作收斂進各頁「⋯」底部抽屜，清除重複按鈕"
 }
