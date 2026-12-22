@@ -1,0 +1,24 @@
+# Keystores & secrets
+*.jks
+*.keystore
+android/local.properties
+android/app/build.gradle
+src/utils/cloudSync.js
+
+# Personal runtime data & browser profiles
+data/
+
+# Dependencies & build artifacts
+node_modules/
+dist/
+android/.gradle/
+android/build/
+android/app/build/
+*.apk
+*.apk.idsig
+
+# QA screenshots & logs
+qa-*/
+*.log
+.DS_Store
+Thumbs.db
