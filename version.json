@@ -1,6 +1,6 @@
 {
-  "versionCode": 70,
-  "versionName": "3.0.1",
-  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.1/FolioStudy-Mobile-v3.0.1.apk",
-  "notes": "1. 手機版統一設計系統（頂欄 44px、四級字級、三級圓角、統一留白 14px）\n2. 手機版彈窗全面統一為貼底 Bottom Sheet（含拖曳把手與 safe-area 保護）\n3. 首頁、背單字、記憶卡、精讀筆記首屏減量，打開即見核心動作與內容\n4. 次要操作收斂進各頁「⋯」底部抽屜，清除重複按鈕"
+  "versionCode": 71,
+  "versionName": "3.0.2",
+  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.2/FolioStudy-Mobile-v3.0.2.apk",
+  "notes": "1. 底部導覽新增「更多」2×5 方格頁，直達讀書規劃、記憶卡、精讀筆記、匯入單字、伴讀工作台、白噪音、快速搜尋、雲端同步、Gemini 與帳號設定\n2. 手機版帳號與統計加上返回列，可直回「更多」"
 }
