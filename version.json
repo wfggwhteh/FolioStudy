@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "3.0.2",
-  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.2/FolioStudy-Mobile-v3.0.2.apk",
-  "notes": "1. 手機版 Gemini 入口移至頂欄右上角，不再遮擋卡片按鈕\n2. 首頁問候語改為單行短句與精簡日期（12/22 週二）\n3. 首頁簽到鈕改為緊湊淡底膠囊、移除重複專注分鐘數\n4. 背單字／記憶卡卡片主按鈕改為柔和淡底描邊，淡化刪除圖示\n5. 精讀筆記列表統一套用細線框卡片與右側更新時間"
+  "versionCode": 72,
+  "versionName": "3.0.3",
+  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.3/FolioStudy-Mobile-v3.0.3.apk",
+  "notes": "1. 移除「更多」頁，底部導覽列恢復 5 個獨立主分頁（今日／記憶／閱讀／專注／帳號）\n2. 帳號與統計改為一級主分頁，移除手機版多餘返回列\n3. 抽出共用 useTabSwipe Hook，記憶與閱讀雙分頁皆支援一致的左右滑動切換與防誤觸\n4. 伴讀工作台（ArtifactDrawer）手機版改為貼底 Bottom Sheet，統一返回鍵堆疊規則"
 }
