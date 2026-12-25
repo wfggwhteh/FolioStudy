@@ -1,6 +1,6 @@
 {
-  "versionCode": 79,
-  "versionName": "3.0.10",
-  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.10/FolioStudy-Mobile-v3.0.10.apk",
-  "notes": "Folio 靜讀書房 v3.0.10 — 競品互動優點移植與三輪 Playwright 體驗精修\n\n- 方向性空間視圖過場動畫、底部導覽動態膠囊與講義專屬礦物色票\n- 底部抽屜彈性滑入物理動畫與複選模式 Toast 自動避讓\n- 跨分頁頂欄即時專注計時膠囊（一鍵返回專注）\n- 段考倒數 × 講義章節熟練度深度連動與一鍵刷弱項章節\n- 講義書房三層鑽取過場、五分頁左右滑動切換與段考篩選器\n- 單字管理窄螢幕雙行搜尋／清除鈕／即時數量篩選膠囊、記憶卡發牌與滑動光暈回饋、四選一進度動能條"
+  "versionCode": 80,
+  "versionName": "3.0.11",
+  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.11/FolioStudy-Mobile-v3.0.11.apk",
+  "notes": "Folio 靜讀書房 v3.0.11 — 直屏 3D 書庫地鐵單字跑酷改版\n\n- 全新 HiDPI 60fps 真 3D 透視投影直屏跑酷（支援淺／深色雙主題）\n- 三座建築感 3D 單字拱門、高對比遠距預讀牌匾與藥丸式回饋浮字\n- 物理障礙（低矮柵欄跳躍／高架橫樑翻滾）、旋轉金幣與公平性緩衝區\n- 單手觸控滑動＋點擊車道＋底部快捷鍵＋桌面鍵盤全支援\n- 通過遊玩者代理兩輪視覺迭代與 Playwright 全邏輯審核（0 pageerror）"
 }
