@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "3.0.7",
-  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.7/FolioStudy-Mobile-v3.0.7.apk",
-  "notes": "- 手機底欄升級為 6 欄獨立主分頁（今日／記憶／講義／閱讀／專注／帳號），桌機側欄同步新增「講義」入口\n- 推出三層「講義書房」：教科書／講義書架 → 章節列表 → 5 分頁工作台（匯入教材｜講義筆記｜AI 統整｜提問解惑｜AI 小考）\n- 新增「從 PDF 選頁匯入」：可選書架 PDF 或本機上傳並指定頁碼範圍（如 1-5, 12）轉壓縮圖匯入\n- 新增「AI 講義筆記」：支援 LaTeX 公式與 {{挖空}} 背誦遮罩，可一鍵儲存／更新至精讀筆記\n- 升級 Android 原生內嵌 Gemini 自動回填監聽器，支援 unit-note / unit-summary / unit-quiz / unit-qa 一鍵匯入\n- 雲端同步納入 studyCourses 與去大圖後的 studyUnits（含 Tombstones），並修復打包腳本 Gradle 版本選擇邏輯"
+  "versionCode": 77,
+  "versionName": "3.0.8",
+  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.8/FolioStudy-Mobile-v3.0.8.apk",
+  "notes": "- 第 1 輪體驗優化：修正 AI 小考選中難度「建議」標籤對比度；手機 Toast 改為單則顯示（2.2s）不再堆疊遮擋底部按鈕；講義熟練度滑桿觸控高度擴增至 44px\n- 第 2 輪體驗優化：專注頁白噪音音量滑桿由 4px 擴大至 36px 觸控區；閱讀器夜間亮度滑桿擴大至 36px；手機版精讀筆記標題輸入框增高至 40px\n- 第 3 輪深色模式優化：修正深色模式 Toast 刺眼白底改為柔和暖灰浮層；修正深色模式滑桿白底殘影；講義章節標題輸入框增高至 42px"
 }
