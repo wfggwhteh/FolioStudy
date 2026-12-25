@@ -1,6 +1,6 @@
 {
-  "versionCode": 78,
-  "versionName": "3.0.9",
-  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.9/FolioStudy-Mobile-v3.0.9.apk",
-  "notes": "- 統一全站子頁頁首 SubPageHeader：讀書規劃、背單字（匯入／拼寫／單字管理）、講義（章節列表／工作台）一律左上角 ← 返回\n- 精簡講義 4 個 AI 分頁動作列（AiActionBar）：畫面保留 1 主鈕＋「手動／貼上」，「複製 Prompt」收進貼上抽屜\n- 講義筆記自動同步：貼上或編輯儲存講義筆記後，自動靜默同步至「閱讀 → 精讀筆記」\n- 講義書房頂欄統一為 [標題][＋][⋯]，移除教科書與章節裸露垃圾桶，並新增長按複選與批量刪除章節\n- 新增跨頁橋接：在 PDF 閱讀器設定抽屜點擊「送到講義」可將指定頁碼範圍直接轉存進既有或新章節並跳轉開啟"
+  "versionCode": 79,
+  "versionName": "3.0.10",
+  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.10/FolioStudy-Mobile-v3.0.10.apk",
+  "notes": "Folio 靜讀書房 v3.0.10 — 競品互動優點移植與三輪 Playwright 體驗精修\n\n- 方向性空間視圖過場動畫、底部導覽動態膠囊與講義專屬礦物色票\n- 底部抽屜彈性滑入物理動畫與複選模式 Toast 自動避讓\n- 跨分頁頂欄即時專注計時膠囊（一鍵返回專注）\n- 段考倒數 × 講義章節熟練度深度連動與一鍵刷弱項章節\n- 講義書房三層鑽取過場、五分頁左右滑動切換與段考篩選器\n- 單字管理窄螢幕雙行搜尋／清除鈕／即時數量篩選膠囊、記憶卡發牌與滑動光暈回饋、四選一進度動能條"
 }
