@@ -1,6 +1,6 @@
 {
-  "versionCode": 73,
-  "versionName": "3.0.4",
-  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.4/FolioStudy-Mobile-v3.0.4.apk",
-  "notes": "1. 單字與記憶卡複習新增「每 10 題回合小結卡」，支援一鍵繼續下一回合或休息返回\n2. 精讀筆記列表支援左右滑動快捷動作（右滑置頂／取消，左滑展開置頂與刪除鈕）\n3. 新增細膩微互動回饋（3D 翻牌過渡、答錯輕微搖晃、答對柔和綠光脈衝與一致震動）\n4. 修復未滑動筆記卡片右下角透出底色的微瑕疵"
+  "versionCode": 74,
+  "versionName": "3.0.5",
+  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.5/FolioStudy-Mobile-v3.0.5.apk",
+  "notes": "1. 修復單字書長按進入複選後，下一本需點擊兩下才能勾選的 Bug（改以目標 ID＋逾時攔截，套用至全站）\n2. 新增 PDF、精讀筆記、記憶卡牌組的資料夾分類功能（建立、改名、解散、移入／移出）\n3. 新增 PDF、精讀筆記、記憶卡牌組的長按複選與批量刪除功能\n4. 抽出共用 useLongPressMultiSelect Hook 與 FolderOrganizerUI 元件維持一致手感"
 }
