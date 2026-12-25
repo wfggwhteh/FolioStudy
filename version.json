@@ -1,6 +1,6 @@
 {
-  "versionCode": 77,
-  "versionName": "3.0.8",
-  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.8/FolioStudy-Mobile-v3.0.8.apk",
-  "notes": "- 第 1 輪體驗優化：修正 AI 小考選中難度「建議」標籤對比度；手機 Toast 改為單則顯示（2.2s）不再堆疊遮擋底部按鈕；講義熟練度滑桿觸控高度擴增至 44px\n- 第 2 輪體驗優化：專注頁白噪音音量滑桿由 4px 擴大至 36px 觸控區；閱讀器夜間亮度滑桿擴大至 36px；手機版精讀筆記標題輸入框增高至 40px\n- 第 3 輪深色模式優化：修正深色模式 Toast 刺眼白底改為柔和暖灰浮層；修正深色模式滑桿白底殘影；講義章節標題輸入框增高至 42px"
+  "versionCode": 78,
+  "versionName": "3.0.9",
+  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.9/FolioStudy-Mobile-v3.0.9.apk",
+  "notes": "- 統一全站子頁頁首 SubPageHeader：讀書規劃、背單字（匯入／拼寫／單字管理）、講義（章節列表／工作台）一律左上角 ← 返回\n- 精簡講義 4 個 AI 分頁動作列（AiActionBar）：畫面保留 1 主鈕＋「手動／貼上」，「複製 Prompt」收進貼上抽屜\n- 講義筆記自動同步：貼上或編輯儲存講義筆記後，自動靜默同步至「閱讀 → 精讀筆記」\n- 講義書房頂欄統一為 [標題][＋][⋯]，移除教科書與章節裸露垃圾桶，並新增長按複選與批量刪除章節\n- 新增跨頁橋接：在 PDF 閱讀器設定抽屜點擊「送到講義」可將指定頁碼範圍直接轉存進既有或新章節並跳轉開啟"
 }
