@@ -1,6 +1,6 @@
 {
-  "versionCode": 80,
-  "versionName": "3.0.11",
-  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.11/FolioStudy-Mobile-v3.0.11.apk",
-  "notes": "Folio 靜讀書房 v3.0.11 — 直屏 3D 書庫地鐵單字跑酷改版\n\n- 全新 HiDPI 60fps 真 3D 透視投影直屏跑酷（支援淺／深色雙主題）\n- 三座建築感 3D 單字拱門、高對比遠距預讀牌匾與藥丸式回饋浮字\n- 物理障礙（低矮柵欄跳躍／高架橫樑翻滾）、旋轉金幣與公平性緩衝區\n- 單手觸控滑動＋點擊車道＋底部快捷鍵＋桌面鍵盤全支援\n- 通過遊玩者代理兩輪視覺迭代與 Playwright 全邏輯審核（0 pageerror）"
+  "versionCode": 81,
+  "versionName": "3.0.12",
+  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.12/FolioStudy-Mobile-v3.0.12.apk",
+  "notes": "Folio 靜讀書房 v3.0.12 — 直屏 3D 單字跑酷 v2 深度融合重構\n\n- 題目卡下移至角色腳下眼平視區（支援 2 行完整釋義、字母提示槽與接近進度條）\n- 拱門決策區 Focus Slow-Mo（0.58× 減速＋暖金焦點光暈）與提前衝刺 +50 速答獎勵\n- 軌道金幣升級為目標單字字母代幣，吃到即解鎖下方字母線索\n- 新增藍色發音光球（自動朗讀單字）與 3D 圖書館地鐵列車障礙\n- 連續答對 3 題啟動飛天書本滑板（Hoverboard），撞障礙自動碎裂護體保命\n- 窄螢幕滑板啟用時頂欄自動收斂防分數裁切，通過 Playwright 審核（0 pageerror）"
 }
