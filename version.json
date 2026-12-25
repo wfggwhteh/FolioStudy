@@ -1,6 +1,6 @@
 {
-  "versionCode": 75,
-  "versionName": "3.0.6",
-  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.6/FolioStudy-Mobile-v3.0.6.apk",
-  "notes": "- 新增「AI 學習單元」（規劃頁入口）：掃描教材圖片／補充筆記 → AI 統整（KaTeX 公式與觀念卡）→ 帶 anchor 追問解惑 → AI 命題測驗（單選＋簡答自評、自動更新熟練度與錯題轉記憶卡）\n- 雲端同步補齊筆記資料夾（noteFolders）與牌組資料夾（deckFolders）雙向合併與 Tombstones，並相容舊版快照\n- 精讀筆記與科目篩選防禦性加固：刪除篩選中科目自動重設、新增筆記驗證有效科目\n- 拆分 ReaderView 與 VocabView 子元件，降低維護複雜度且不影響既有學習規則"
+  "versionCode": 76,
+  "versionName": "3.0.7",
+  "apkUrl": "https://github.com/wfggwhteh/FolioStudy/releases/download/v3.0.7/FolioStudy-Mobile-v3.0.7.apk",
+  "notes": "- 手機底欄升級為 6 欄獨立主分頁（今日／記憶／講義／閱讀／專注／帳號），桌機側欄同步新增「講義」入口\n- 推出三層「講義書房」：教科書／講義書架 → 章節列表 → 5 分頁工作台（匯入教材｜講義筆記｜AI 統整｜提問解惑｜AI 小考）\n- 新增「從 PDF 選頁匯入」：可選書架 PDF 或本機上傳並指定頁碼範圍（如 1-5, 12）轉壓縮圖匯入\n- 新增「AI 講義筆記」：支援 LaTeX 公式與 {{挖空}} 背誦遮罩，可一鍵儲存／更新至精讀筆記\n- 升級 Android 原生內嵌 Gemini 自動回填監聽器，支援 unit-note / unit-summary / unit-quiz / unit-qa 一鍵匯入\n- 雲端同步納入 studyCourses 與去大圖後的 studyUnits（含 Tombstones），並修復打包腳本 Gradle 版本選擇邏輯"
 }
